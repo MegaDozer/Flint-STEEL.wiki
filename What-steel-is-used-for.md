@@ -1,0 +1,1 @@
+Steel has armor, tools, and sword variants.
