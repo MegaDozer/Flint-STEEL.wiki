@@ -6,4 +6,4 @@ To make steel, combine semi-steel and charcoal to make 2 steel ingots.
 Steel is used to make armor, tools and a sword.
 
 
-![steelingot128x128](https://github.com/user-attachments/assets/964df1a1-47f6-421e-adb3-df016249f47e)******
+![steelingot128x128](https://github.com/user-attachments/assets/964df1a1-47f6-421e-adb3-df016249f47e)
